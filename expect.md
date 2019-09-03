@@ -12,12 +12,12 @@ In some cases it is only necessary that one of a few tests has a true state. Bec
 
 ### <a id="pick">Pick</a>
 
-This is delayed actions to chose one of several returned values. The numbered versions will only return a single value, but the generalized pick method @{expect:pick}.
+This is delayed actions to chose among several argument values. The numbered versions @{Expect:first} to @{Expect:twelft} will only pick and return a single value among the varargs, but the generalized method @{Expect:pick} can pick and return several. The same holds for @{Expect:filter}, each value is run through the filter callback and if it returns true then the value is kept.
 
 ### <a id="transform">Transform</a>
 
-This is delayed actions to somehow transform a value. The delayed action will return the same value, but somehow transformed.
+This is delayed actions to somehow transform the provided values. The delayed action will map its transform over each value and return the result. That is the same, but somehow transformed value. The same holds for the generalized @{Expect:map}, each value is run through the map callback and the result is kept.
 
 ### <a id="condition">Condition</a>
 
-This is delayed actions to compare the values. The delayed action will return a boolean value.
+This is delayed actions to compare the values. The delayed action will compare one or more stored values with the provided values, and then return a boolean value. If the length of the stored values and the provided values does not match, then the shorter is broadcast over the longer. The broadcast algorithm compares two elements, using the true index into the longer one, and using a modulus index for the shorter one. As an optimization it will return false immediately if either length is zero, but if the lengths are equal and non-zero the modulus operation will be skipped.
