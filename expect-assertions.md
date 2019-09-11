@@ -12,7 +12,7 @@ In some cases it is only necessary that one of a few tests has a true state. Bec
 
 ### <a id="pick">Pick</a>
 
-This is delayed actions to chose among several argument values. The numbered versions @{Expect:first} to @{Expect:twelft} will only pick and return a single value among the varargs, but the generalized method @{Expect:pick} can pick and return several. The same holds for @{Expect:filter}, each value is run through the filter callback and if it returns true then the value is kept.
+This is delayed actions to chose among several argument values. The numbered versions @{Expect:first} to @{Expect:twelfth} will only pick and return a single value among the varargs, but the generalized method @{Expect:pick} can pick and return several. The same holds for @{Expect:filter}, each value is run through the filter callback and if it returns true then the value is kept.
 
 ### <a id="transform">Transform</a>
 
