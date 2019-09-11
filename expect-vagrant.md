@@ -1,6 +1,6 @@
 # Expect Vagrant
 
-## Minimal setup with expect role
+## Minimal setup
 
 Expect uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant), and a complete setup can be made quite easily.
 
@@ -39,7 +39,7 @@ Expect uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant
 
 This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. See `scripts` in [composer.json](https://github.com/jeblad/Expect/blob/master/composer.json) for actual calls.
 
-## Additional setup
+## Extended setup
 
 ### Luarocks and ldoc
 
