@@ -56,6 +56,27 @@ It is necessary to install `luarocks` and a few libs to recreate the generated d
 
 This should make a working `ldoc`. An actual call would be `composer ldoc`.
 
+## Import of pages
+
+A few pages for testing can be imported in the new instance.
+
+1. Open a terminal at the new Vagrant instance
+
+        vagrant ssh
+
+2. Go to the expect folder and import the pages.
+
+        cd /vagrant/mediawiki/extensions/Expect
+        composer import
+
+3. Go to the mediawiki root, rebuild recent changes, and rebuild site stats.
+
+        cd /vagrant/mediawiki
+        php maintenance/rebuildrecentchanges.php
+        php maintenance/initSiteStats.php --update
+
+4. Done
+
 ## Manual verification
 
 A few manual checks to verify proper operation.
