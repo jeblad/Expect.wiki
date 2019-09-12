@@ -7,33 +7,23 @@ Expect uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant
 1. Make sure you have Vagrant, etc, prepare a development directory, and move to that directory.
 2. Clone Mediawiki
 
-	```bash
-	git clone --recursive https://gerrit.wikimedia.org/r/mediawiki/vagrant .
-	```
+       git clone --recursive https://gerrit.wikimedia.org/r/mediawiki/vagrant .
 
 3. Add role unless [#535661](https://gerrit.wikimedia.org/r/#/c/mediawiki/vagrant/+/535661/) has been merged. (You need [git-review](https://www.mediawiki.org/wiki/Gerrit/git-review) to do this.)
 
-	```bash
-	git review -d 535661
-	```
+        git review -d 535661
 
 4. Run setup.
 
-	```bash
-	./setup.sh
-	```
+        ./setup.sh
 
 5. Enable role for Expect. This pulls inn role for Scribunto, which pulls in additional roles.
 
-	```bash
-	vagrant roles enable expect
-	```
+        vagrant roles enable expect
 
 6. Start the instance.
 
-	```bash
-	vagrant up
-	```
+        vagrant up
 
 7. Done.
 
@@ -47,15 +37,11 @@ It is necessary to install `luarocks` and a few libs to recreate the generated d
 
 1. Install luarocks. This will pull in several additional packages, the most important is lua5.1.
 
-	```bash
-	sudo apt install luarocks
-	```
+        sudo apt install luarocks
 
 2. Install ldoc. This will pull in several additional packages, like penlight, markdown, and luafilesystem.
 
-	```bash
-	sudo luarocks install ldoc
-	```
+        sudo luarocks install ldoc
 
 3. Done.
 
