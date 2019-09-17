@@ -2,7 +2,7 @@
 
 ## Minimal setup
 
-Expect uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant), and a complete setup can be made quite easily.
+This extension uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant), and a complete setup can be made quite easily.
 
 1. Make sure you have Vagrant, etc, prepare a development directory, and move to that directory.
 2. Clone Mediawiki
@@ -17,7 +17,7 @@ Expect uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki-Vagrant
 
         ./setup.sh
 
-5. Enable role for Expect. This pulls inn role for Scribunto, which pulls in additional roles.
+5. Enable the role for Expect. This pulls inn the role for Scribunto, which pulls in additional roles.
 
         vagrant roles enable expect
 
@@ -31,7 +31,7 @@ This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. A
 
 ### Problems
 
-At 6. there might be a problem during `git clone`. This can be usually be solved by a `vagrant reload`, and then a `git submodule update`, like so
+At [6.] there might be a problem during `git clone`. This can be usually be solved by a `vagrant reload`, and then a `git submodule update`, like so
 
 ```bash
 vagrant reload --provision
@@ -64,7 +64,7 @@ A few pages for testing can be imported in the new instance.
 
         vagrant ssh
 
-2. Go to the expect folder and import the pages.
+2. Go to the Expect folder and import the pages.
 
         cd /vagrant/mediawiki/extensions/Expect
         composer import
