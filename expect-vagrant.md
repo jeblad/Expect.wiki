@@ -83,14 +83,14 @@ A few manual checks to verify proper operation.
 
 Run `composer import` to load the examples.
 
-Open the page “Module:Export-expect”, and go to the console. Posting the example code you should get the result described in the comment.
+Open the page “Module:Export-expect” for editing, and scroll down to the console. Typing the example code you should get the result described in the comment.
 
 ```lua
 = type( p )           -- 'table'
 = mw.dumpObject( p )  -- this is the actual table
 ```
 
-Open the page “Module:Hello-world”, and go to the console. Posting the example code you should get the result described in the comment.
+Open the page “Module:Hello-world” for editing, and scroll down to the console. Typing the example code you should get the result described in the comment.
 
 ```lua
 = p._hello('Foo') -- 'Hi there Foo!'
