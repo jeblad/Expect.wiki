@@ -1,4 +1,4 @@
-# Expect Vagrant
+# Vagrant
 
 ## Minimal setup
 
