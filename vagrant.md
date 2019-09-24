@@ -27,7 +27,7 @@ This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. A
 
 ### Problems
 
-At [6.] there might be a problem during `git clone`. This can be usually be solved by a `vagrant reload`, and then a `git submodule update`, like so
+At [5.] there might be a problem during `git clone`. This can be usually be solved by a `vagrant reload`, and then a `git submodule update`, like so
 
 ```bash
 vagrant reload --provision
