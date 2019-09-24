@@ -9,23 +9,19 @@ This extension uses [Mediawiki-Vagrant](https://www.mediawiki.org/wiki/MediaWiki
 
        git clone --recursive https://gerrit.wikimedia.org/r/mediawiki/vagrant .
 
-3. Add role unless [#535661](https://gerrit.wikimedia.org/r/#/c/mediawiki/vagrant/+/535661/) has been merged. (You need [git-review](https://www.mediawiki.org/wiki/Gerrit/git-review) to do this.)
-
-        git review -d 535661
-
-4. Run setup.
+3. Run setup.
 
         ./setup.sh
 
-5. Enable the role for Expect. This pulls inn the role for Scribunto, which pulls in additional roles.
+4. Enable the role for Expect. This pulls inn the role for Scribunto, which pulls in additional roles.
 
         vagrant roles enable expect
 
-6. Start the instance.
+5. Start the instance.
 
         vagrant up
 
-7. Done.
+6. Done.
 
 This should create a working environment with `phpmd`, `phpcs`, and `phpunit`. An actual call would be `composer unit`. See `scripts` in [composer.json](https://github.com/jeblad/Expect/blob/master/composer.json) for all calls.
 
