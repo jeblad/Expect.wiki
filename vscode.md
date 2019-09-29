@@ -16,4 +16,4 @@ The extensions used during development
 - [PHP Symbols](https://marketplace.visualstudio.com/items?itemName=linyang95.php-symbols) `ext install linyang95.php-symbols`
 - [phpcs](https://marketplace.visualstudio.com/items?itemName=ikappas.phpcs) `ext install ikappas.phpcs`
 - [vscode-luacheck](https://marketplace.visualstudio.com/items?itemName=dwenegar.vscode-luacheck) `ext install dwenegar.vscode-luacheck`
-- [WMFsnippets](https://marketplace.visualstudio.com/items?itemName=jeblad-3.WMFsnippets) or [GitHub: jeblad/vscode-wikimediafunctions-snippets] `ext install jeblad-3.WMFsnippets`
+- [WMFsnippets](https://marketplace.visualstudio.com/items?itemName=jeblad-3.WMFsnippets) or [GitHub: jeblad/vscode-wikimediafunctions-snippets](https://github.com/jeblad/vscode-wikimediafunctions-snippets) `ext install jeblad-3.WMFsnippets`
